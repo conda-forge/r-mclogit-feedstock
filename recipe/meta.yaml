@@ -3,7 +3,7 @@
 
 package:
   name: r-mclogit
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c6a6179546869d944d2bb51a3d171d9eb15ee0375cf09067703a8dfe296c7faf
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
